@@ -1,0 +1,3 @@
+C:/Users/Jim/CLionProjects/KAFU-List/cmake-build-debug/CMakeFiles/KAFU_List.dir
+C:/Users/Jim/CLionProjects/KAFU-List/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Jim/CLionProjects/KAFU-List/cmake-build-debug/CMakeFiles/rebuild_cache.dir
